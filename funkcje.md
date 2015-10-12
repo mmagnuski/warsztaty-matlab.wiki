@@ -52,8 +52,8 @@ doc median
 ```
 
 ### Dalszy plan:  
-* funkcja `sin()`
-* funkcja `plot()` i zagnieżdżanie funkcji `plot(sin(x));`
+* przypominamy sobie zakresy (`0:0.05:10`) oraz poznajemy funkcję `linspace`
+* funkcja `sin()` oraz funkcja `plot()`, a także zagnieżdżanie funkcji `plot(sin(x));`
 * piszemy swoją pierwszą funkcję(add_nums, matrix_screen)
   na początku zawsze piszemy:  
 
@@ -67,6 +67,11 @@ doc median
   function suma = add_nums(num1, num2)
   ```  
 
-* piszemy swoją nieco trudniejszą funkcję i poznajemy stwierdzenie warunkowe if
-* ćwiczenia, ćwiczenia
+* rozbudowujemy naszą funkcję i poznajemy stwierdzenie warunkowe `if`
+* piszemy nieco trudniejszą funkcję `ktora_wieksza`
+* przykład funkcji "z prawdziwego zdarzenia" : `pop_loadset` - wczytywanie danych
+* na podstawie wczytanych danych (`EEG`) poznajemy struktury
+* jeżeli starczy nam czasu - piszemy funkcję, która robi coś z danymi `EEG`
+* dodajemy do funkcji kilka `if`'ów sprawdzających czy dane spełniają nasze założenia
+* ćwiczenia, ćwiczenia, ćwiczenia
 * imprezujemy do białego rana
