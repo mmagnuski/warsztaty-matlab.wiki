@@ -52,6 +52,7 @@ doc median
 ```
 
 ### Dalszy plan:  
+* przetestujcie sobie funkcje: `who`, `whos`, `clc`, `why`
 * przypominamy sobie zakresy (`0:0.05:10`) oraz poznajemy funkcję `linspace`
 * funkcja `sin()` oraz funkcja `plot()`, a także zagnieżdżanie funkcji `plot(sin(x));`
 * piszemy swoją pierwszą funkcję(add_nums, matrix_screen)
