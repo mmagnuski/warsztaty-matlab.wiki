@@ -53,22 +53,45 @@ doc median
 
 ### Dalszy plan:  
 * przetestujcie sobie funkcje: `who`, `whos`, `clc`, `why`
-* przypominamy sobie zakresy (`0:0.05:10`) oraz poznajemy funkcję `linspace`
-* funkcja `sin()` oraz funkcja `plot()`, a także zagnieżdżanie funkcji `plot(sin(x));`
-* piszemy swoją pierwszą funkcję(add_nums, matrix_screen)
-  na początku zawsze piszemy:  
+* przypominamy sobie zakresy (`0:0.05:10`) oraz poznajemy funkcję `linspace`  
 
+  ```matlab
+  doc linspace
+  x = linspace(-10, 10, 2001)
+  ```  
+
+* funkcja `sin()` oraz funkcja `plot()`, a także zagnieżdżanie funkcji `plot(sin(x));`
+* `plot()` przyjmuje dodatkowe argumenty np. `plot(x, sin(x), 'r--')`
+* krótkie przypomnienie o tym, że w matlabie ścieżki przeszukiwania są ważne: `addpath()`, `pathtool`
+* piszemy swoją pierwszą funkcję - `matrix_screen` do zalewania ekranu potokiem liczb rodem z matrixa
+  Definiując funkcję na początku zawsze piszemy:
+
+  ```matlab
+  function nazwa_funkcji(argumenty)
+  ```
+  
+  To informacja dla matlaba, że:
+  * definiujemy funkcję (`function`)
+  * funkcja ta ma konkretną nazwę (`nazwa_funkcji`)
+  * funkcja ta przyjmuje pewne argumenty (`argumenty`)
+  
+  Gdy tworzymy naszą drugą funkcję, `add_nums` musimy ją zdefiniować trochę inaczej, ponieważ będzie ona zwracać pewien rezultat:  
   ```matlab
   function co_zwraca = nazwa_funkcji(argumenty)
   ```  
 
-  W naszym wypadku zwracana zmienna będzie się nazywać `suma`, nazwa funkcji to natomiast `add_nums` a argumenty są dwa, nazwiemy je `num1` oraz `num2`, piszemy więc:  
+  W naszym wypadku (funkcja `add_num`) zwracana zmienna będzie się nazywać `suma`, nazwa funkcji to natomiast `add_nums` a argumenty są dwa, nazwiemy je `num1` oraz `num2`, piszemy więc:  
 
   ```matlab
   function suma = add_nums(num1, num2)
   ```  
 
-* rozbudowujemy naszą funkcję i poznajemy stwierdzenie warunkowe `if`
+* rozbudowujemy naszą funkcję i poznajemy stwierdzenie warunkowe `if`, przy okazji dowiadujemy się że poprzez komendę `exist('num2', 'var')` możemy sprawdzić czy zmienna o nazwie `num2` istnieje. Możemy sprawdzić też:  
+
+  ```matlab
+  exist('god')
+  ```
+
 * piszemy nieco trudniejszą funkcję `ktora_wieksza`
 * przykład funkcji "z prawdziwego zdarzenia" : `pop_loadset` - wczytywanie danych
 * na podstawie wczytanych danych (`EEG`) poznajemy struktury
