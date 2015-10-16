@@ -93,9 +93,3 @@ doc median
   ```
 
 * piszemy nieco trudniejszą funkcję `ktora_wieksza`
-* przykład funkcji "z prawdziwego zdarzenia" : `pop_loadset` - wczytywanie danych
-* na podstawie wczytanych danych (`EEG`) poznajemy struktury
-* jeżeli starczy nam czasu - piszemy funkcję, która robi coś z danymi `EEG`
-* dodajemy do funkcji kilka `if`'ów sprawdzających czy dane spełniają nasze założenia
-* ćwiczenia, ćwiczenia, ćwiczenia
-* imprezujemy do białego rana
