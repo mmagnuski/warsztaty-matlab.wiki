@@ -5,17 +5,34 @@
 * wątpliwości i pytania słowem nie do opisania
 
 #### struktury (EEG)
-* uruchamianie eeglaba
+* uruchamianie eeglaba (po uruchomieniu możemy zrobić `clear` bo eeglab wrzuca nam do workspace'a dużo śmieci)
 * nawigowanie po folderach z poziomu matlaba
-* import danych eeg
-  pop_loadset()
-* poznajemy struktury
+* import i przeglądanie danych eeg
+  - `pop_loadset()`
+  - `pop_eegplot()`
+* poznajemy struktury, krótkie intro z adresowania:
+  ```matlab
+  % struktury mogą mieć wiele pól o konkretnych nazwach
+  fields(EEG)
+
+  % w przypadku eeglabowej struktury jednym z najważniejszy pól
+  % jest pole data - tam znajduje się cały zapis sygnału
+  % do pól struktury dostajemy się tak: nazwa_struktury.nazwa_pola
+  EEG.data
+
+  % w polu data jest macierz z danymi (ale jest ona 3D - elektrody x czas x epoki)
+  % możemy w związku z tym adresować pole data tak jak macierz
+  EEG.data(12, :, 1) % <- 12 elektroda, cały czas, pierwsza epoka
+  ```
 
 #### ERP
 * jak zrobić ERPa
   - z wykorzystaniem interfejsu i `eegh`
   - za pomocą `mean()`
-* robimy funkcję, która plotuje ładnie erpa z danych
+* robimy funkcję, która liczy i ładnie rysuje erpa z danych
+  - poznajemy `xlabel` i `ylabel`
+  - ew. zmieniamy `FontSize`
+
 
 #### automatyzacja - pętle
 
@@ -76,3 +93,8 @@ end
 ```
 
 Zobaczmy co daje nam funkcja `dir`
+
+Dalej:
+- dzięki `dir` dostajemy listę plików taką jak ta przy ostatniej pętli
+- w związku z tym możemy skorzystać z pętli i po kolei podawać nazwy plików do funkcji `pop_loadset` - a następnie do naszej funkcji `plotuj_to`
+- gdy nasza pętla będzie już działać doświadczycie magicznego momentu `sit back and relax` vel `możesz wyjść z psem na spacer` - kiedy to komputer się za Was męczy, a Wy możecie odpocząć.
